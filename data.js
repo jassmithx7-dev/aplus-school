@@ -292,7 +292,7 @@ window.CURRICULUM = [
           "Learn your dealer's lenders, promo terms and approval process. Most residential deals are financed."
         ],
         videos: [
-          { id: "5VLR2yYFhb4", title: "Generac vs Kohler vs Briggs: Which Lasts?" },
+          { id: "BjX92yy06hA", title: "Generac vs Kohler vs Cummins: Honest Comparison (2026)" },
           { id: "2xMCDrSUmwQ", title: "Four Standby Generators Tested to the Limit" }
         ],
         search: "Generac vs Kohler standby generator dealer comparison"
