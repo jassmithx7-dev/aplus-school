@@ -187,6 +187,7 @@ window.CURRICULUM = [
           "Generac requires a minimum 250-gallon tank. 500 gallons is common for 22–26kW units.",
           "80% fill rule: a 500-gal tank holds about 400 usable gallons.",
           "Runtime = usable gallons ÷ gallons per hour at expected load (from the spec sheet).",
+          "NOTE: the 3 gal/hr figure in this week's self-test answer is a placeholder, not from a Generac spec sheet. Look up the real 50%-load LP burn rate for the 22kW and 26kW and update the answer in data.js.",
           "Cold weather cuts how fast a tank can vaporize propane — a too-small tank can starve the unit in a January ice storm.",
           "Owned vs. leased tanks; the propane company sets tanks under NFPA 58 setback rules."
         ],
@@ -204,7 +205,7 @@ window.CURRICULUM = [
       "Find your own gas meter and read its rating plate."
     ],
     selftest: "A propane customer asks, \"How long will it run in a 3-day ice storm?\" Walk through your answer.",
-    answer: "1) A 500-gal tank holds about 400 usable gallons (80% fill rule). 2) Look up gallons per hour at about 50% load on the spec sheet for their unit. 3) 3 days = 72 hours, so 72 \u00d7 gal/hr = gallons used. Example: at 3 gal/hr that's about 216 gallons, which a full 500-gal tank covers. 4) Add the caveats: start the storm with the tank well above half, consider auto-delivery, and remember cold weather limits how fast a small tank can supply gas. That's why 500 gal beats 250 for a 22\u201326kW unit."
+    answer: "1) A 500-gal tank holds about 400 usable gallons (80% fill rule). 2) Look up gallons per hour at about 50% load on the spec sheet for their unit. 3) 3 days = 72 hours, so 72 \u00d7 gal/hr = gallons used. Example (placeholder rate, replace with the spec sheet figure): at 3 gal/hr that's about 216 gallons, which a full 500-gal tank covers. 4) Add the caveats: start the storm with the tank well above half, consider auto-delivery, and remember cold weather limits how fast a small tank can supply gas. That's why 500 gal beats 250 for a 22\u201326kW unit."
   },
   {
     id: "w9",
