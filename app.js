@@ -92,6 +92,12 @@
     var st = el("div", "selftest");
     st.appendChild(el("h3", null, "Self-test"));
     st.appendChild(el("p", null, wk.selftest));
+    if (wk.answer) {
+      var det = el("details", "answer");
+      det.appendChild(el("summary", null, "Show answer"));
+      det.appendChild(el("div", "answer-body", wk.answer));
+      st.appendChild(det);
+    }
     st.appendChild(check(wk.id + "-st", "I can answer this without notes"));
     sec.appendChild(st);
 

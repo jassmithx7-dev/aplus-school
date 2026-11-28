@@ -49,7 +49,8 @@ window.CURRICULUM = [
       "Read the nameplates on your furnace/heat pump, water heater, dryer and range. Write down volts, amps and any LRA figure.",
       "Total your home's big loads in a simple table. You'll reuse it in Weeks 5–6."
     ],
-    selftest: "Why can't a 22kW generator always start a 5-ton AC even though the AC only runs at about 5kW?"
+    selftest: "Why can't a 22kW generator always start a 5-ton AC even though the AC only runs at about 5kW?",
+    answer: "For a split second at startup, the compressor can draw several times its running current. Find the locked-rotor amps (LRA) on its nameplate. A 5-ton unit's surge can momentarily ask for more than 22kW, on top of whatever else is running. The voltage sags, the AC may fail to start, and lights flicker. Fixes: a soft starter on the AC, a larger generator, or load management so the AC starts while other big loads are off."
   },
   {
     id: "w3",
@@ -103,7 +104,8 @@ window.CURRICULUM = [
       "Download the spec sheet and owner's manual for the 22kW and 26kW Guardian from generac.com. Read both once, fully.",
       "Find 3 installed units in your area. Note where each sits relative to the meter, windows and gas line."
     ],
-    selftest: "Explain the difference between a whole-house and an essential-circuits install, and when you'd recommend each."
+    selftest: "Explain the difference between a whole-house and an essential-circuits install, and when you'd recommend each.",
+    answer: "Whole-house: a service-rated transfer switch at the meter backs up every circuit. The generator must be big enough for the whole home, or paired with load management. Recommend it when the customer wants no compromises and the load calculation supports it. Essential circuits: the switch feeds a small subpanel of chosen circuits (fridge, furnace, well pump, some lights and outlets). It's cheaper and allows a smaller unit. Recommend it when budget matters most, or when big loads like electric heat would otherwise force a huge generator."
   },
   {
     id: "w5",
@@ -155,7 +157,8 @@ window.CURRICULUM = [
       "Size 3 practice homes: 1,800 sq ft gas-heat ranch on NG; 2,800 sq ft heat-pump two-story; rural farmhouse on a well and propane.",
       "For each, write the recommendation in one sentence a homeowner would understand."
     ],
-    selftest: "A heat-pump home with 15kW strip heat wants whole-house coverage on natural gas. What are your two options, and what does each cost the homeowner in comfort or money?"
+    selftest: "A heat-pump home with 15kW strip heat wants whole-house coverage on natural gas. What are your two options, and what does each cost the homeowner in comfort or money?",
+    answer: "Option 1: a bigger generator that carries the strip heat with everything else. Remember the natural gas derate: a 26kW on NG is only about 22.5kW, so this may mean a liquid-cooled unit. Full comfort, highest cost. Option 2: a 22\u201326kW air-cooled unit plus load management (SMMs) that locks out or sheds the strip heat. The heat pump still runs, but in a deep freeze the house may not hold full temperature. Lower cost, less comfort in extreme cold. Lay out both and let the customer choose."
   },
   {
     id: "w7",
@@ -200,7 +203,8 @@ window.CURRICULUM = [
       "Call two local propane suppliers. Ask about tank sizes, lease vs. buy, setting fees and lead time.",
       "Find your own gas meter and read its rating plate."
     ],
-    selftest: "A propane customer asks, \"How long will it run in a 3-day ice storm?\" Walk through your answer."
+    selftest: "A propane customer asks, \"How long will it run in a 3-day ice storm?\" Walk through your answer.",
+    answer: "1) A 500-gal tank holds about 400 usable gallons (80% fill rule). 2) Look up gallons per hour at about 50% load on the spec sheet for their unit. 3) 3 days = 72 hours, so 72 \u00d7 gal/hr = gallons used. Example: at 3 gal/hr that's about 216 gallons, which a full 500-gal tank covers. 4) Add the caveats: start the storm with the tank well above half, consider auto-delivery, and remember cold weather limits how fast a small tank can supply gas. That's why 500 gal beats 250 for a 22\u201326kW unit."
   },
   {
     id: "w9",
@@ -252,7 +256,8 @@ window.CURRICULUM = [
       "Call LFUCG Building Inspection: what does a residential standby generator need, and how long does it take? Repeat for one surrounding county.",
       "Mock site visit on your own home: pick the spot, measure clearances, note gas and electric run lengths."
     ],
-    selftest: "The homeowner wants it under the back deck beside the bedroom window so they can't see it. What do you say, and where do you suggest instead?"
+    selftest: "The homeowner wants it under the back deck beside the bedroom window so they can't see it. What do you say, and where do you suggest instead?",
+    answer: "It can't go there. Units can't sit under decks or overhangs, and they must be at least 5 ft from windows, doors and vents because of carbon monoxide. The inspector will fail it, and it's a safety risk to the family. Suggest a side-yard spot near the gas meter and the electric meter: it keeps the 18 in rear and 36 in side clearances, and shorter runs lower their cost. To hide it, use shrubs or a fence screen that stays outside the required clearances and doesn't block airflow."
   },
   {
     id: "w11",
@@ -304,7 +309,8 @@ window.CURRICULUM = [
       "Read 30 one- and two-star reviews of local generator dealers. Every complaint is a promise you can make.",
       "Once hired, ask to enroll in Generac's dealer sales courses (Kitchen Table Selling, D.I.S.C.)."
     ],
-    selftest: "Deliver your 5-minute presentation to someone and handle three objections they throw at you."
+    selftest: "Deliver your 5-minute presentation to someone and handle three objections they throw at you.",
+    answer: "There's no single right answer. Score yourself on these: Did you ask why now before pitching? Did you recommend one clear option, plus one up or down, instead of a menu? For each objection, did you acknowledge it, ask a question to find the real concern, then answer it? Did you ask for the sale or set a dated next step? If any are a no, rehearse that part again."
   }
 ];
 
