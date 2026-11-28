@@ -73,7 +73,7 @@ window.CURRICULUM = [
         search: "Generac automatic transfer switch how it works"
       },
       {
-        heading: "Air-cooled vs. liquid-cooled",
+        heading: "The lineup: Guardian (air-cooled), Protector (liquid-cooled), PWRcell",
         learn: [
           "Guardian Series air-cooled covers most homes (roughly 10–28kW). The 22kW and 26kW kits with a 200A switch are your bread and butter.",
           "Protector Series liquid-cooled is for large homes and light commercial.",
@@ -81,9 +81,10 @@ window.CURRICULUM = [
         ],
         videos: [
           { id: "F48JjFGx98M", title: "Air-Cooled vs Liquid-Cooled Whole Home Generators" },
-          { id: "HMHuj7oHsvA", title: "Air-Cooled vs Liquid-Cooled: Why One Costs $10,000 More" }
+          { id: "VkDca7v4FXA", title: "Air-Cooled vs Liquid-Cooled Generators: Which Is Right for You" },
+          { id: "iQ_O0YnCDPw", title: "New-Generation Generac 18kW Air-Cooled Install Walkthrough" }
         ],
-        search: "Generac Guardian vs Protector series"
+        search: "Generac Guardian series home standby overview"
       },
       {
         heading: "Watch full installs, start to finish",
